@@ -89,6 +89,15 @@ Písmená r), s), t) a u) definujú pojmy súvisiace s fyzickou a objektovou bez
 
 Napokon písmeno v) definuje pojem vedúci, ktorý má v systéme zákona kľúčové postavenie — vedúci je nositeľom väčšiny povinností pri zabezpečovaní ochrany utajovaných skutočností v rámci konkrétneho štátneho orgánu, obce, vyššieho územného celku alebo inej právnickej osoby (pozri najmä § 8). Definícia je funkčná — vedúcim je vždy štatutárny orgán, resp. starosta alebo predseda VÚC, pričom pri kolektívnom štatutárnom orgáne zákon predpokladá písomné poverenie konkrétneho člena, ktorý potom vystupuje ako vedúci na účely tohto zákona. Táto konštrukcia zabezpečuje, že zodpovednosť za ochranu utajovaných skutočností je vždy personifikovaná na konkrétnu fyzickú osobu, aj keď je štatutárnym orgánom právnickej osoby kolektívny orgán (napríklad predstavenstvo).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžik/1/2017](https://www.nsud.sk/data/att/047/551579.1336f7.pdf) — 1. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžik-1-2017.md)
+  > „Najvyšší súd ďalej poukazuje, že samotné označenie informácie za utajovanú skutočnosť bez ďalšieho, nie je dôvodom na nepreskúmanie informácie podľa zákona o slobodnom prístupe k informáciám.“
+- *NS SR* [2Sžik/2/2017](https://obcan.justice.sk/content/public/item/8d118dfa-0943-4a36-966d-06cae059c540) — 30. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžik-2-2017.md)
+  > „Najvyšší súd Slovenskej republiky poukazuje, že zákon o slobodnom prístupe k informáciám nedefinuje pojem informácia. Nepriamo je použiteľná definícia s § 2 písm. b) zákona č. 215/2004 Z. z.“
+  >
+  > „Najvyšší súd je názoru, že pri sprístupňovaní informácií je vždy potrebné vyhodnotiť, či neexistuje aj implicitné obmedzenie prístupu k informáciám, vyplývajúce z iných právnych predpisov, na ktoré zákon o slobodnom prístupe k informáciám výslovne neodkazuje.“
+
 ### § 3
 
 **Doslovné znenie:**
@@ -123,6 +132,11 @@ Stupeň Dôverné (odsek 5) sa už neviaže na záujmy štátu v medzinárodnom 
 Napokon stupeň Vyhradené (odsek 6), najnižší stupeň utajenia, sa vzťahuje na poškodenie právom chránených záujmov právnickej osoby alebo fyzickej osoby, ktoré by bolo nevýhodné pre záujmy Slovenskej republiky — ide teda o najmiernejší zásah, ktorý sa v hierarchii kategórií ujmy z § 2 písm. d) označuje ako „nevýhodnosť". Práve tento stupeň je v praxi najčastejší a vzťahuje sa naň aj mierne odlišný, zjednodušený režim previerky (bezpečnostná previerka I. stupňa vykonávaná samotným vedúcim podľa § 8 ods. 2 písm. e), nie úradom).
 
 Odsek 2 upravuje formálnu stránku označovania — každý zo štyroch stupňov má svoje slovné označenie s veľkým začiatočným písmenom, ako aj skratku (PT, T, D, V), ktoré sa v praxi používajú pri fyzickom označovaní utajovaných písomností a nosičov. Dôsledné dodržiavanie tohto označovania je súčasťou administratívnej bezpečnosti podľa § 6 ods. 5 a jeho nesprávne alebo chýbajúce použitie môže zakladať priestupok podľa neskorších ustanovení zákona.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/7/2022](https://obcan.justice.sk/content/public/item/b656f82f-4e52-4ba2-ad11-80f12f363642) — 27. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-7-2022-1015200052-2.md)
+  > „Okrem toho mal správny súd posúdiť, či v konkrétnej veci je opodstatnené zaradenie tejto skutočnosti do príslušného stupňa (Vyhradené, resp. Dôverné), a to s ohlasom na charakteristiku týchto stupňov v § 3 ods. 5 a 6 zákona č. 215/2004 Z. z., teda na konkrétne záujmy, ktorých ochrane tieto stupne majú slúžiť. Úlohou správneho súdu, samozrejme, nie je nahrádzať úvahu príslušného orgánu o tom, aké záujmy, z akého dôvodu a na ako dlho majú byť chránené zaradením určitej informácie medzi utajované skutočnosti, ale preveriť, či tento orgán túto úvahu vykonal v medziach určených právnym poriadkom“
 
 ### § 3a
 
@@ -200,6 +214,11 @@ Formulácia „utajovanou skutočnosťou nemôže byť" znamená, že ide o abso
 
 Odsek 2 rieši typickú praktickú situáciu, keď sa v jednom dokumente alebo zázname prelínajú informácie podliehajúce zákazu utajovania s inými, legitímne utajovanými čiastkovými informáciami (napríklad zápisnica obsahujúca popri kritike nehospodárneho nakladania s prostriedkami aj skutočne citlivé bezpečnostné údaje). V takom prípade zákon neumožňuje utajiť celý dokument ako celok len preto, že obsahuje aj chránenú časť — pôvodca je povinný prijať opatrenia, ktoré umožnia sprístupnenie nezakázanej časti pri súčasnom zachovaní ochrany oprávnene utajovanej časti. V praxi to najčastejšie znamená čiastočné znesprístupnenie (redakciu) dokumentu, teda vyčlenenie a sprístupnenie tej časti, na ktorú sa zákaz utajovania vzťahuje, pri zachovaní utajenia zvyšku. Toto ustanovenie sa podľa § 3a ods. 6 analogicky vzťahuje aj na limitované informácie, čím sa zabezpečuje jednotný štandard transparentnosti bez ohľadu na to, ktorý z dvoch ochranných režimov sa na informáciu inak uplatňuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžik/1/2017](https://www.nsud.sk/data/att/047/551579.1336f7.pdf) — 1. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžik-1-2017.md)
+  > „Najvyšší súd poukazuje, že ak informácia o nezákonnom alebo nesprávnom postupe alebo nezákonnom rozhodnutí verejných činiteľov a orgánu verejnej moci nemôže byť utajovanou skutočnosťou (§ 4 ods. 1 písm. a/ zákona č. 215/2004 Z. z.), tak táto skutočnosť sama o sebe vylučuje obmedzenie prístupu k informáciám podľa § 8 ods. 1 zákona o slobodnom prístupe k informáciám.“
+
 ### § 5
 
 **Doslovné znenie:**
@@ -266,6 +285,18 @@ Priemyselná bezpečnosť (odsek 8) je jedinou zložkou, ktorá sa výslovne via
 
 Odsek 10 obsahuje splnomocňovacie ustanovenie pre úrad na vydanie vykonávacej vyhlášky (všeobecne záväzného právneho predpisu), ktorá podrobne rozvádza požiadavky na všetkých sedem zložiek ochrany. Táto delegácia legislatívnej právomoci na úrad je typickým znakom technicky náročnej, rýchlo sa vyvíjajúcej oblasti (najmä pokiaľ ide o bezpečnosť technických prostriedkov a šifrovú ochranu), kde je žiaduce, aby podrobná úprava mohla byť pružnejšie aktualizovaná bez potreby novelizácie samotného zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/7/2022](https://obcan.justice.sk/content/public/item/e3378e12-39d8-45d4-b281-9488e4359759) — 30. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-7-2022-1015200052-1.md)
+  > „Žalovaný pri rozhodovaní podľa zákona č. 211/2000 Z. z. musí prostredníctvom jeho § 8 ods. 1 chrániť aj záujem na ochrane utajovaných skutočností, teda okrem iného aby neboli vyzradené. Hrozba, že by v dôsledku jeho činnosti po zrušení jeho rozhodnutia správnym súdom mohlo dôjsť k vyzradeniu utajovanej skutočnosti neoprávnenej osobe (§ 6 ods. 1 zákona č. 215/2004 Z. z.), je tak dostatočne závažnou ujmou na záujmoch, ktoré žalovaný musí … chrániť. Takáto ujma opodstatňuje, aby sa priznal odkladný účinok kasačnej sťažnosti proti takémuto zrušujúcemu rozsudku správneho súdu.“
+  >
+  > „Keďže ochrana utajovaných skutočností je súčasne aj verejným záujmom, je odkladný účinok aj v súlade s ním.“
+- *NS SR* [5Sžo/22/2012](https://www.nsud.sk/data/att/ed6/663945.37c9ef.pdf) — 28. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-22-2012.md)
+  > „najvyšší súd poukazuje na zásadu, že dokazovanie treba vykonávať tak, aby boli chránené utajované skutočnosti a zákonom alebo štátom uznaná povinnosť mlčanlivosti.“
+  >
+  > „Súd preto pri dokazovaní musí využívať všetky procesné prostriedky na to, aby boli chránené utajované skutočnosti a povinnosť mlčanlivosti.“
+  *Poznámka:* Rozhodnutie vychádza z Občianskeho súdneho poriadku (§ 124 OSP), ktorý bol v správnom súdnictve nahradený Správnym súdnym poriadkom.
+
 ### § 7
 
 **Doslovné znenie:**
@@ -328,6 +359,12 @@ Zvyšné písmená pokrývajú zostatkovú kategóriu ďalších opatrení vypl�
 
 Odsek 3 rieši osobitnú situáciu vzniku funkcie vedúceho u osoby, ktorá má byť súčasne určená na oboznamovanie sa s utajovanými skutočnosťami — keďže táto osoba ešte nie je vedúcim (a teda nemôže sama žiadať o vlastnú previerku), žiadosť o vykonanie previerky podáva ten, kto ju do funkcie vedúceho vymenúva, volí alebo inak ustanovuje (napríklad príslušný orgán pri menovaní štatutára, alebo volebná komisia pri voľbe). Osobitný odkaz na § 35 ods. 1 upravuje špecifický postup pre previerku starostu obce a predsedu vyššieho územného celku, ktorí sú volenými funkcionármi miestnej a regionálnej samosprávy s vlastným osobitným režimom vzniku funkcie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/7/2022](https://obcan.justice.sk/content/public/item/b656f82f-4e52-4ba2-ad11-80f12f363642) — 27. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-7-2022-1015200052-2.md)
+  > „V dôsledku toho je predseda súdu vo vzťahu k týmto informáciám štatutárnym orgánom pôvodcu tejto informácie a jeho úlohou je podľa § 8 ods. 1 a ods. 2 písm. a) zákona č. 215/2004 Z. z. - v súlade s označenou smernicou, ktorú ministerstvo vydalo pri výkone svojej právomoci podľa § 71 písm. c) druhého bodu zákona č. 757/2004 Z. z. rozhodovať o trvaní a zrušení utajenia príslušnej skutočnosti.“
+  *Poznámka:* Rozhodnutie používa pojem „štatutárny orgán“ zo staršieho znenia § 8 ods. 1; aktuálne znenie ukladá povinnosti vedúcemu.
+
 ### § 9
 
 **Doslovné znenie:**
@@ -376,6 +413,11 @@ Materiálne predpoklady zahŕňajú súhlas s oboznamovaním sa a s vykonaním p
 Odsek 2 zdôrazňuje, že splnenie predpokladov nie je jednorazovou podmienkou platnou len v okamihu vzniku oprávnenia, ale musí trvať kontinuálne počas celej doby platnosti osvedčenia (§ 28) alebo určenia (§ 31, pri stupni Vyhradené) — táto priebežnosť je zabezpečená mechanizmom preverovania nových skutočností podľa § 29, ktorý umožňuje úradu zrušiť platnosť osvedčenia, ak sa preukáže, že osoba prestala spĺňať niektorý z predpokladov.
 
 Odsek 3 upravuje miernejší režim pre najnižší stupeň utajenia Vyhradené — navrhovaná osoba tu nemusí spĺňať predpoklad podľa písmena h) (platné osvedčenie úradu vydávané po previerke II. až IV. stupňa), keďže pri stupni Vyhradené postačuje previerka I. stupňa vykonávaná samotným vedúcim (§ 8 ods. 2 písm. e), § 17 písm. a), § 20) a namiesto osvedčenia sa vyžaduje určenie podľa § 31 ods. 1 a 2 — ide teda o zjednodušenú, decentralizovanú formu previerkového konania zodpovedajúcu nižšej miere rizika spojenej s najnižším stupňom utajenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžik/4/2019](https://www.nsud.sk/data/att/b82/515816.97da14.pdf) — 4. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžik-4-2019.md)
+  > „Sú teda dané dve kategórie osôb, ktorým môže vzniknúť oprávnenie na oboznamovanie sa s utajovanými skutočnosťami. Prvá kategória osôb musí kumulatívne spĺňať predpoklady na vznik oprávnenia na oboznámenie sa s utajovanými skutočnosťami explicitne vymedzené v ust. § 10 ods. 1 písm. a/ až j/ zákona č. 215/2004 Z.z., ktoré sa zisťujú bezpečnostnou previerkou. Prístup týchto osôb k utajovaným skutočnostiam je potom podmienený vydaním osvedčenia, určením stupňa utajenia a nevyhnutného rozsahu utajovaných skutočností a podpísaním vyhlásenia o mlčanlivosti ( § 26 ods. 1 a 31 zákona č. 215/2004 Z.z. ).“
 
 ### § 11
 
@@ -462,6 +504,13 @@ Odsek 2 obsahuje demonštratívny výpočet dvanástich okolností kvalifikovan�
 
 Písmeno c) obsahuje dvanásťbodový katalóg individuálnych rizikových charakteristík osoby, ktorý vychádza z medzinárodne uznávaných kritérií personálnej previerky (analogických s kritériami používanými v rámci NATO a EÚ). Zahŕňa minulé alebo súčasné spoločenstvo so špiónmi, teroristami, sabotérmi alebo osobami dôvodne podozrievanými z takých aktivít (bod 1); členstvo alebo podporu organizácií usilujúcich sa nezákonnými prostriedkami odstrániť demokratický spoločenský poriadok (bod 2) — táto formulácia má priamy vzťah k ústavnému poriadku Slovenskej republiky a ochrane demokratického štátu; preukázateľný nátlak v dôsledku finančnej situácie (bod 3) a preukázateľnú závislosť od alkoholu či iných návykových látok (bod 4) — bod 4 sa čiastočne prekrýva s § 13 písm. a), avšak s miernejším formulačným štandardom „preukázateľne" oproti "podľa záverov lekárskeho vyšetrenia"; zainteresovanosť na sexuálnom konaní vedúcom k vydieraniu alebo nátlaku (bod 5) — klasický rizikový faktor spravodajskej praxe (tzv. "honey trap"); preukázanú nečestnosť alebo nedôveryhodnosť vo vzťahu k ochrane utajovaných skutočností (bod 6); vážne alebo opakované porušenie bezpečnostných predpisov neoprávneným prenikaním do zabezpečených systémov (bod 7); chorobu alebo mentálny či emočný stav spôsobilý výrazne narušiť úsudok a správanie (bod 8); preukázateľný nátlak príbuzných alebo blízkych priateľov zneužiteľných cudzou spravodajskou službou, teroristickou skupinou, nelegálnou organizáciou alebo rizikovou skupinou (bod 9) — táto kategória rozširuje okruh rizikových faktorov aj na osoby v okolí posudzovanej osoby, čo je typické pre previerky vyšších stupňov, kde sa skúma aj rodinné a sociálne prostredie; prijímanie neoprávnených platieb, darov či iných výhod alebo zneužívanie postavenia na získanie neoprávnených požitkov (bod 10) — korupčné riziko; disponovanie majetkom neprimeraným priznaným príjmom bez schopnosti alebo ochoty preukázať jeho legálny pôvod (bod 11) — majetkové previerkové kritérium analogické majetkovým previerkam vo verejnej funkcii; a napokon historicky podmienené kritérium absolvovania štúdia, kurzu alebo školenia bezpečnostného charakteru na Vysokej škole Felixa Edmundoviča Dzeržinského KGB Zväzu sovietskych socialistických republík (bod 12) — konkrétne pomenovaná vzdelávacia inštitúcia sovietskej tajnej služby, ktorej absolvovanie automaticky zakladá bezpečnostné riziko bez ohľadu na iné okolnosti, čo demonštruje pretrvávajúci vplyv historického, geopolitického rozmeru slovenskej bezpečnostnej legislatívy formovanej skúsenosťou s predchádzajúcim režimom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [12Snr/2/2025](https://obcan.justice.sk/content/public/item/c1a5ed86-ff6e-45ce-a345-938eca4f82f3) — 28. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-12Snr-2-2025.md)
+  > „Najvyšší správny súd sa stotožnil s právnym názorom uvedeným v rozsudku tunajšieho súdu sp. zn. 35Snr/2/2021, z ktorého vyplýva, že § 14 ods. 2 zákona č. 215/2004 Z. z. definujúci pojem bezpečnostné riziko je konštruovaný ako taxatívny výpočet skutočností, a nie ako generálna klauzula, čo znamená, že žalovaný musí byť pri aplikácii tohto ustanovenia schopný zistený skutkový stav podradiť pod niektorú z nich. Vzhľadom na preferovaný gramatický výklad tohto ustanovenia je potrebné trvať na tom, aby v prípade použitia skutkovej podstaty uvedenej v písmene c) bod 6. boli preukázané konkrétne skutočnosti o interakcii žalobcu s utajovanými skutočnosťami či inými chránenými údajmi a zároveň jeho nečestnosť, či nedôveryhodnosť vo vzťahu k nim.“
+- *NSS SR* [11Snr/2/2022](https://obcan.justice.sk/content/public/item/8a9f2abe-d407-4385-af7f-c91805d55435) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-11Snr-2-2022.md)
+  > „Ako už bolo judikované, pod pojmom „bezpečnostné riziko“ je potrebné rozumieť samotné podozrenie z existencie bezpečnostných rizík. Pritom posudzovanie informačnej hodnoty určitých zistení je nutne vždy úvahou pravdepodobnostnou, založenou v určitej miere na odhade. Preto niekedy pre záver o existencii bezpečnostného rizika (§ 14 ods. 2 zákona č. 215/2004 Z. z.) postačí zistenie, že je pravdepodobné, že príslušná zákonom predvídaná skutková podstata bola naplnená. Môže to tak byť však iba v prípade, že takáto eventualita je najpravdepodobnejším vysvetlením skutkových zistení, a že na základe dostupných údajov sa javia byť významne pravdepodobnejšie ako iné do úvahy pripadajúce vysvetlenia“
+
 ### § 15
 
 **Doslovné znenie:**
@@ -522,6 +571,11 @@ Odsek 4 rieši osobitnú, medzinárodnoprávnu situáciu previerky štátneho ob
 Odsek 5 rozširuje okruh subjektov oprávnených požiadať o vykonanie previerky nad rámec vedúceho, a to na fyzickú osobu, komisiu alebo iný orgán, pokiaľ to ustanovuje osobitný zákon — ide o subsidiárnu právomoc aktivovanú len na základe explicitného odkazu v inom právnom predpise (napríklad pri previerke poslancov, sudcov alebo iných ústavných funkcionárov podľa ich vlastných organizačných zákonov).
 
 Odsek 6 explicitne potvrdzuje oprávnenie navrhovanej osoby poskytnúť požadované osobné údaje podľa prílohy č. 3 — táto formulácia (namiesto povinnosti) zvýrazňuje, že poskytnutie takýchto citlivých osobných údajov je aktom slobodnej vôle osoby, spojeným so súhlasom podľa § 10 ods. 1 písm. d), a jej odopretie (analogicky ako odvolanie súhlasu podľa § 24 ods. 2 písm. a) má za následok nemožnosť dokončiť previerkové konanie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [13Snr/1/2024](https://obcan.justice.sk/content/public/item/761c3995-4f92-4848-b0f3-e25df8f3d2f3) — 1. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-13Snr-1-2024.md)
+  > „Je potrebné si uvedomiť, že tieto informácie mal žalobca v súlade s § 16 ods. 2 zákona č. 215/2004 Z. z. poskytnúť už pri vypĺňaní bezpečnostného dotazníka a nie až následne pri bezpečnostných pohovoroch, respektíve v predtestovom rozhovore. Najvyšší správny súd v tejto súvislosti zdôrazňuje, že podľa § 16 ods. 2 zákona č. 215/2004 Z. z. je navrhovaná osoba povinná v osobnom, ako aj bezpečnostnom dotazníku uvádzať úplné a pravdivé údaje.“
 
 ### § 17
 
@@ -660,6 +714,13 @@ Odsek 2 určuje príslušnosť na vykonanie pohovoru — vykoná ho ten istý or
 
 Odseky 3 a 4 upravujú osobitný, kontroverznejší nástroj — psychofyziologické overenie pravdovravnosti (v praxi známe ako polygrafové vyšetrenie). Zákon dôsledne rozlišuje dva režimy jeho použitia: dobrovoľné overenie na žiadosť samotnej navrhovanej osoby (odsek 3), o možnosti ktorého musí byť osoba výslovne poučená — tu ide o nástroj, ktorý môže navrhovaná osoba využiť vo svoj prospech, aby podporila vlastnú vyjadrenú verziu skutočností; a povinné overenie (odsek 4), ktoré sa uskutoční „vždy" (teda kogentne, bez diskrécie orgánu ani súhlasu osoby) v situácii, keď sú vyjadrenia navrhovanej osoby počas pohovoru v rozpore so zistenými skutočnosťami, ktoré by mohli byť prekážkou vydania osvedčenia alebo dôvodom zrušenia jeho platnosti. Táto dvojrežimová konštrukcia odzrkadľuje citlivosť použitia polygrafového vyšetrenia z hľadiska základných práv — v prevažnej väčšine prípadov je vylúčené jeho použitie proti vôli osoby, avšak zákon predpokladá výnimku pre situáciu priameho rozporu medzi tvrdeniami osoby a zistenými skutočnosťami, kde overenie pravdovravnosti slúži na objektivizáciu ďalšieho postupu previerkového orgánu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/18/2023](https://obcan.justice.sk/content/public/item/79923ef4-ff0a-49a1-a1d3-a907a3782ffb) — 14. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-18-2023.md)
+  > „V každom prípade žalobca musí mať možnosť vyjadriť sa k zisteným skutočnostiam, čo výslovne ustanovuje druhá veta § 25 ods. 1 zákona č. 215/2004 Z. z. Na tomto mieste ďalej kasačný súd pripomína vlastnú judikatúru k § 25 ods. 4 zákona č. 215/2004 Z. z., podľa ktorej „podmienkou na uskutočnenie tohto vyšetrenia ex offo je rozpor medzi zistenou skutočnosťou a vyjadrením navrhovanej osoby v rámci bezpečnostného pohovoru. Tento rozpor sa buď potvrdí alebo nepotvrdí práve prostredníctvom psychofyziologického overenia pravdovravnosti.“
+  >
+  > „Psychofyziologické overenie pravdovravnosti sa teda neuskutočňuje bez existencie rozporu vyjadrenia navrhovanej osoby v priebehu bezpečnostného pohovoru s konkrétnou zistenou skutočnosťou, ktorá by mohla byť prekážkou na vydanie osvedčenia.“
+
 ### § 26
 
 **Doslovné znenie:**
@@ -682,6 +743,15 @@ Odsek 2 upravuje negatívny výsledok — pri zistení nesplnenia predpokladov �
 Odsek 4 stanovuje kvalifikovaný spôsob doručenia oboch typov výsledku — písomné doručenie do vlastných rúk navrhovanej osoby, čo zabezpečuje, že adresát sa preukázateľne s výsledkom oboznámi (relevantné aj pre počítanie odvolacej lehoty podľa § 30 ods. 1).
 
 Odsek 5 dopĺňa informačnú povinnosť voči vedúcemu, ktorý o previerku požiadal — na rozdiel od navrhovanej osoby sa mu výsledok len písomne oznamuje (nie doručuje do vlastných rúk s plnou odôvodňovacou náležitosťou), pretože vedúci nie je adresátom samotného rozhodnutia či osvedčenia, ale len subjektom s legitímnym záujmom vedieť o výsledku previerky svojho podriadeného alebo navrhovanej osoby na účely ďalšieho postupu podľa § 8 ods. 2 písm. g) (určenie alebo zrušenie určenia navrhovanej osoby).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Snr/1/2017](https://www.nsud.sk/data/att/c31/648709.b1493d.pdf) — 27. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Snr-1-2017.md)
+  > „správny orgán zistené skutočnosti musí v odôvodnení svojho rozhodnutia popísať len v tých medziach, aby nepoprel zmysel ochrany utajovanou skutočnosťou. Avšak z odôvodnenia jeho rozhodnutia musí byť zrejmé, že sa zaoberal dôvodmi, pre ktoré správny orgán ukončil bezpečnostnú previerku žalobcu pre stupeň utajenia Dôverné vydaním rozhodnutia podľa § 26 ods. 2 zákona č. 215/2004 Z. z. a musí byť aj zrejmé, ktoré okolnosti - popisom v takých medziach, aby nepoprel zmysel ochrany utajovaných skutočnosťou, viedli správny orgán k záveru o tom, že žalobcu nemožno považovať za bezpečnostné spoľahlivú osobu. Popri tom je povinný vyhodnotiť dôvodnosť utajenia utajovaných informácií.“
+- *NS SR* [6Sž/17/2012](https://www.nsud.sk/data/att/0f0/663950.a1479e.pdf) — 27. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sž-17-2012.md)
+  > „Náležitosti rozhodnutia vydaného v konaní o bezpečnostnej previerke zákonodarca ustanovuje v § 26 ods. 3 zákona č. 215/2004 Z. z.“
+  >
+  > „Skutočnosť, že vo výroku rozhodnutia žalovaný neuviedol konkrétne písmeno zákonného ustanovenia, v zmysle ktorého rozhodol odkazom len na samotnú zákonnú normu nespôsobuje nezrozumiteľnosť ani zmätočnosť preskúmavaného rozhodnutia a nemôže mať ani za následok porušenia práva žalobcu na obhajobu.“
 
 ### § 27
 
@@ -740,6 +810,15 @@ Povinnosť úradu preveriť splnenie predpokladov po zistení nových skutočnos
 
 Druhá veta zabezpečuje procesnú kontinuitu s ostatnými ustanoveniami druhej hlavy — na konanie o zrušení platnosti osvedčenia sa primerane (teda s prihliadnutím na špecifiká tohto mimoriadneho konania, nie mechanicky) použijú ustanovenia § 24 až § 26, teda pravidlá o začatí a zastavení previerky, o bezpečnostnom pohovore a o spôsobe ukončenia previerky vrátane formálnych náležitostí negatívneho rozhodnutia. Zrušenie platnosti osvedčenia má tak z procesného hľadiska analogickú štruktúru ako pôvodné previerkové konanie, avšak s tým rozdielom, že namiesto vydania nového osvedčenia či zamietavého rozhodnutia o žiadosti ide o zrušenie už existujúceho oprávnenia — s dôsledkom okamžitého zániku oprávnenia oboznamovať sa s utajovanými skutočnosťami dotknutého stupňa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/18/2023](https://obcan.justice.sk/content/public/item/79923ef4-ff0a-49a1-a1d3-a907a3782ffb) — 14. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-18-2023.md)
+  > „Napadnuté rozhodnutie sťažovateľa v čase existencie osvedčenia nemohlo konštatovať, že žalobca len nespĺňa predpoklady na vznik oprávnenia podľa § 10 ods. 1 zákona č. 215/ 2004 Z. z., ale súčasne muselo napadnuté rozhodnutie sťažovateľa konštatovať, že sa žalobcovi zrušuje platnosť osvedčenia tak, ako to predpokladá § 29 zákona č. 215/2004 Z. z.“
+  >
+  > „V čase platnosti osvedčenia teda sťažovateľ nemohol postup podľa § 29 zákona č. 215/2004 Z. z. „prekonvertovať“ do postupu podľa § § 24 a nasl. citovaného zákona. Sťažovateľ však protiprávne tieto rozličné postupy zmiešal.“
+- *NSS SR* [2Snr/1/2019](https://obcan.justice.sk/content/public/item/c01d0363-28f4-49a4-9742-ecea1b62fc71) — 18. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Snr-1-2019.md)
+  > „Správny súd už v predošlom výklade vysvetlil, že proces bezpečnostnej previerky, podľa ktorého sa primerane postupuje aj podľa § 29 zákona č. 215/2004 Z. z., je procesom, v ktorom sa nevykonáva formálne dokazovanie tak, ako pozná Správny poriadok. Národný bezpečnostný úrad si svoj záver o spĺňaní podmienok podľa § 10 ods. 1 cit. zák. vytvára vážením pravdepodobnosti operatívnych informácií a ich porovnávaním s informáciami získanými z iných zdrojov, osobitne z bezpečnostného pohovoru, prípadne z psychofyziologického overenia pravdovravnosti.“
+
 ### § 30
 
 **Doslovné znenie:**
@@ -758,3 +837,10 @@ Odsek 1 vymedzuje okruh napadnuteľných rozhodnutí odkazom na štyri typy kona
 Odsek 2 upravuje takzvané autoremedúrne oprávnenie úradu — možnosť sám rozhodnúť o odvolaní, ale výlučne ak mu v plnom rozsahu vyhovie (teda úrad nemôže odvolanie sám zamietnuť ani mu vyhovieť len čiastočne). Ak úrad nevyužije túto možnosť, je povinný odvolanie do 30 dní od jeho doručenia predložiť odvolaciemu orgánu spolu s vlastným stanoviskom a celým spisovým materiálom — táto lehota zabezpečuje, že vec sa nezdrží neprimerane dlho na úrovni úradu, ktorý pôvodné rozhodnutie vydal.
 
 Odsek 3 identifikuje odvolací orgán ako výbor Národnej rady Slovenskej republiky zriadený osobitným predpisom (v praxi ide o osobitný výbor s parlamentnou kontrolnou funkciou nad spravodajskými službami a súvisiacimi bezpečnostnými otázkami) — ide o mimoriadne riešenie, ktoré vyníma túto oblasť z bežného systému správneho súdnictva alebo hierarchického odvolania na vyšší správny orgán a zveruje rozhodovanie parlamentnému orgánu, čo odzrkadľuje citlivosť a potrebu politickej kontroly nad rozhodovaním v oblasti prístupu k najcitlivejším štátnym tajomstvám. Tento istý odvolací orgán súčasne rieši aj spory o spôsobe ukončenia previerky medzi Vojenským spravodajstvom a úradom podľa § 18 ods. 3, čím sa zjednocuje inštitucionálne miesto riešenia oboch typov sporov v tejto previerkovej oblasti. Podrobný procesný postup odvolacieho orgánu je ponechaný na úpravu osobitným predpisom, na ktorý zákon odkazuje poznámkou pod čiarou. Napokon zákon stanovuje, že všetky trovy konania súvisiace s odvolaním (podľa odsekov 1 až 3), vrátane prípadných trov súdneho konania, znáša úrad — táto úprava chráni navrhovanú osobu (ktorá sa domáha preskúmania nepriaznivého rozhodnutia štátneho orgánu) pred finančnou záťažou spojenou s uplatnením práva na opravný prostriedok.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Snr/1/2019](https://obcan.justice.sk/content/public/item/c01d0363-28f4-49a4-9742-ecea1b62fc71) — 18. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Snr-1-2019.md)
+  > „Z § 30 ods. 1 zákona č. 215/2004 Z. z. však vyplýva, že voči rozhodnutiu úradu podľa § 29 cit. zák. je prípustné odvolanie, ktoré musí okrem iného obsahovať skutočnosti, ktorými príslušná osoba odôvodňuje zrušenie rozhodnutia.“
+  >
+  > „Z citovaných ustanovení tak nevyplýva, že by pri bezpečnostných previerkach uplatňovala koncentračná zásada a že by v odvolaní nebolo možné uviesť nové alebo ďalšie skutočnosti, ktoré ešte neboli uvedené pred úradom.“
