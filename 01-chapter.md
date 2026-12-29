@@ -782,6 +782,11 @@ Odsek 3 pripúšťa predĺženie lehôt podľa odseku 1 najviac o tri mesiace, a
 
 Odseky 4 a 5 upravujú procesný mechanizmus riešenia formálnych nedostatkov žiadosti alebo podkladových materiálov, ktoré bránia začatiu previerky — úrad vyzve navrhovanú osobu na odstránenie nedostatkov v určenej lehote s poučením o následku neodstránenia (zastavenie previerky podľa § 24 ods. 2 písm. b), pričom počas plynutia tejto lehoty na odstránenie nedostatkov sa previerka priamo zo zákona preruší (odsek 5) — teda čas potrebný na doplnenie dokumentácie sa nezapočítava do lehoty na rozhodnutie podľa odseku 1, čím sa chráni úrad pred zodpovednosťou za prieťahy spôsobené neúplnosťou podania na strane navrhovanej osoby.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [11Snr/2/2022](https://obcan.justice.sk/content/public/item/8a9f2abe-d407-4385-af7f-c91805d55435) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-11Snr-2-2022.md)
+  > „K námietke nedodržania lehoty ustanovenej v § 27 ods. 1 písm. a), resp. § 27 ods. 3 zákona č. 215/2004 Z. z. na vydanie rozhodnutia NBÚ, ani túto námietku žalobcu najvyšší správny súd nevyhodnotil ako dôvodnú. Ako uviedol žalovaný a s týmto názorom sa plne stotožňuje i najvyšší správny súd, lehoty na rozhodnutie sú lehotami procesnými, poriadkovými a zákon s ich nedodržaním nespája žiadne právne následky. Slúžia výlučne k tomu, aby orgán vykonávajúci previerku po doručení žiadosti o vykonanie bezpečnostnej previerky nezostal nečinný, ale uskutočnil ju včas a bez zbytočných prieťahov.“
+
 ### § 28
 
 **Doslovné znenie:**

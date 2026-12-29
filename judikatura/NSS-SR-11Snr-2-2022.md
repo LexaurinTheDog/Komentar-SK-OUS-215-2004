@@ -28,9 +28,14 @@
 
 > „V danom prípade správny súd poukazuje na to, že z dikcie zákona č. 215/2004 Z. z. vyplýva, že sú dané dve kategórie osôb, ktorým môže vzniknúť oprávnenie na oboznamovanie sa s utajovanými skutočnosťami. Prvá kategória osôb musí kumulatívne spĺňať predpoklady na vznik oprávnenia na oboznamovanie sa s utajovanými skutočnosťami ustanovené v § 10 ods. 1 písm. a) až j) zákona č. 215/2004 Z. z., pričom prístup týchto osôb k utajovaným skutočnostiam je podmienený okrem iného určením stupňa utajenia a nevyhnutného rozsahu utajovaných skutočností vedúcim ( § 31 zákona č. 215/2004 Z. z. ).“
 
+**K § 27:**
+
+> „K námietke nedodržania lehoty ustanovenej v § 27 ods. 1 písm. a), resp. § 27 ods. 3 zákona č. 215/2004 Z. z. na vydanie rozhodnutia NBÚ, ani túto námietku žalobcu najvyšší správny súd nevyhodnotil ako dôvodnú. Ako uviedol žalovaný a s týmto názorom sa plne stotožňuje i najvyšší správny súd, lehoty na rozhodnutie sú lehotami procesnými, poriadkovými a zákon s ich nedodržaním nespája žiadne právne následky. Slúžia výlučne k tomu, aby orgán vykonávajúci previerku po doručení žiadosti o vykonanie bezpečnostnej previerky nezostal nečinný, ale uskutočnil ju včas a bez zbytočných prieťahov.“
+
 ## Citované v komentári
 
 - § 35 — [02-chapter.md](../02-chapter.md)
 - § 14 — [01-chapter.md](../01-chapter.md)
 - § 81 — [03-chapter.md](../03-chapter.md)
 - § 31 — [02-chapter.md](../02-chapter.md)
+- § 27 — [01-chapter.md](../01-chapter.md)
